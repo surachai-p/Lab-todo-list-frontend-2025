@@ -1441,8 +1441,8 @@ CORS (Cross-Origin Resource Sharing)
 
 ## สรุป
 **URL ของนักศึกษาคือ**:
-- Frontend: `https://your-username.github.io/todo-frontend/`
-- Backend: `https://your-backend.onrender.com`
+- Frontend: `https://imnotppee.github.io/todo-frontend/`
+- Backend: `https://flask-todo-app-gy49.onrender.com`
 
 ---
 
