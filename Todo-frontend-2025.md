@@ -1058,9 +1058,10 @@ npm run dev
 - ✅ UI สวยงาม มี animations
 
 ## บันทึกรูปผลการทดลอง
-```bash
-# บันทึกรูปผลการทดลองที่นี่
-``` 
+
+![alt text](image.png)
+![alt text](image-1.png)
+![alt text](image-2.png)
 
 ### ขั้นตอนที่ 8.4: Test Build
 
@@ -1172,9 +1173,8 @@ git push origin main
 
 
 ## บันทึกรูปผลการ Deploy
-```bash
-# บันทึกรูปผลการ Deploy ที่นี่
-```
+
+![alt text](image-3.png)
 
 ### ขั้นตอนที่ 10.3: หา URL ของ Website
 
@@ -1203,9 +1203,10 @@ https://your-username.github.io/todo-frontend/
 
 ---
 ## บันทึกรูปผลการรันหน้า Front-end
-```bash
-# บันทึกรูปผลการรันหน้า Front-end ที่นี่
-```
+
+![alt text](image-4.png)
+![alt text](image-5.png)
+![alt text](image-6.png)
 
 ## ส่วนที่ 11: Troubleshooting
 
@@ -1399,9 +1400,19 @@ todo-frontend/
 
 ## ส่วนที่ 15: คำถามท้ายการทดลอง
 
-1. **CI/CD Pipeline**: อธิบายขั้นตอนใน GitHub Actions workflow
-2. **CORS**: ทำไม Backend ต้อง enable CORS สำหรับ Frontend
+CI/CD Pipeline (GitHub Actions)
+- คือกระบวนการอัตโนมัติที่ทำให้ทุกครั้งที่ push โค้ดขึ้น GitHub ระบบจะทำงานตามขั้นตอนนี้:
+- Checkout code: ดึงซอร์สโค้ดจาก repo
+- Setup Node.js: เตรียมสภาพแวดล้อมรัน Next.js
+- Install dependencies: ติดตั้งแพ็กเกจทั้งหมด
+- Build Next.js app: สร้างไฟล์ static ของเว็บ
+- Upload artifact: เก็บไฟล์ที่ build เสร็จ
+- Deploy to GitHub Pages: เผยแพร่เว็บไซต์ขึ้นออนไลน์โดยอัตโนมัติ
 
+CORS (Cross-Origin Resource Sharing)
+- Backend ต้องเปิด CORS เพราะ Frontend (GitHub Pages) กับ Backend (Render) อยู่ “คนละโดเมน”
+เบราว์เซอร์จะบล็อกการเรียก API ข้ามโดเมนโดยอัตโนมัติ
+- ดังนั้นต้องเปิด CORS เพื่อ “อนุญาต” ให้ Frontend ของเราเรียก API จาก Backend ได้อย่างปลอดภัย
 
 ## ส่วนที่ 16: แหล่งข้อมูลเพิ่มเติม
 
