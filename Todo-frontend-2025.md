@@ -1,4 +1,4 @@
-# Lab: สร้าง Todo Frontend ด้วย Next.js และ Deploy บน GitHub Pages
+Frontend ด้วย Next.js และ Deploy บน GitHub Pages
 
 ## 🎯 วัตถุประสงค์
 1. สร้าง Frontend Application ด้วย Next.js
@@ -1058,9 +1058,8 @@ npm run dev
 - ✅ UI สวยงาม มี animations
 
 ## บันทึกรูปผลการทดลอง
-```bash
-# บันทึกรูปผลการทดลองที่นี่
-``` 
+<img width="1440" height="865" alt="ภาพถ่ายหน้าจอ 2568-10-29 เวลา 22 02 28" src="https://github.com/user-attachments/assets/b33f24fe-fb11-4a08-ad9c-ebfa4077df97" />
+
 
 ### ขั้นตอนที่ 8.4: Test Build
 
@@ -1172,9 +1171,8 @@ git push origin main
 
 
 ## บันทึกรูปผลการ Deploy
-```bash
-# บันทึกรูปผลการ Deploy ที่นี่
-```
+<img width="1440" height="671" alt="ภาพถ่ายหน้าจอ 2568-10-29 เวลา 22 19 59" src="https://github.com/user-attachments/assets/0d631d33-7e91-4bda-bb1a-dae2a7829995" />
+
 
 ### ขั้นตอนที่ 10.3: หา URL ของ Website
 
@@ -1203,9 +1201,8 @@ https://your-username.github.io/todo-frontend/
 
 ---
 ## บันทึกรูปผลการรันหน้า Front-end
-```bash
-# บันทึกรูปผลการรันหน้า Front-end ที่นี่
-```
+<img width="1433" height="724" alt="ภาพถ่ายหน้าจอ 2568-10-30 เวลา 00 24 55" src="https://github.com/user-attachments/assets/da66f652-6b96-4708-a1be-7b8cdfd9d87c" />
+
 
 ## ส่วนที่ 11: Troubleshooting
 
@@ -1358,50 +1355,71 @@ todo-frontend/
 
 ### Pre-deployment Checklist
 
-- [ ] Node.js 18+ ติดตั้งแล้ว
-- [ ] Git ติดตั้งแล้ว
-- [ ] GitHub Account พร้อม
-- [ ] Backend API ทำงานปกติ
-- [ ] CORS ตั้งค่าถูกต้อง
+- [✓] Node.js 18+ ติดตั้งแล้ว
+- [✓] Git ติดตั้งแล้ว
+- [✓] GitHub Account พร้อม
+- [✓] Backend API ทำงานปกติ
+- [✓] CORS ตั้งค่าถูกต้อง
 
 ### Development Checklist
 
-- [ ] สร้างโปรเจกต์ Next.js
-- [ ] ติดตั้ง dependencies ครบ
-- [ ] สร้าง API layer (`src/lib/api.js`)
-- [ ] สร้าง components ทั้ง 3 ตัว
-- [ ] สร้าง main page
-- [ ] แก้ไข styling
-- [ ] ทดสอบ local ผ่าน
+- [✓] สร้างโปรเจกต์ Next.js
+- [✓] ติดตั้ง dependencies ครบ
+- [✓] สร้าง API layer (`src/lib/api.js`)
+- [✓] สร้าง components ทั้ง 3 ตัว
+- [✓] สร้าง main page
+- [✓] แก้ไข styling
+- [✓] ทดสอบ local ผ่าน
 
 ### Deployment Checklist
 
-- [ ] สร้าง GitHub repository
-- [ ] สร้าง workflow file
-- [ ] ตั้งค่า GitHub Pages
-- [ ] ตั้งค่า workflow permissions
-- [ ] อัพเดท API URL ใน workflow
-- [ ] Push code ไป GitHub
-- [ ] Workflow รันสำเร็จ
-- [ ] Website เข้าถึงได้
-- [ ] ทดสอบ features ครบ
+- [✓] สร้าง GitHub repository
+- [✓] สร้าง workflow file
+- [✓] ตั้งค่า GitHub Pages
+- [✓] ตั้งค่า workflow permissions
+- [✓] อัพเดท API URL ใน workflow
+- [✓] Push code ไป GitHub
+- [✓] Workflow รันสำเร็จ
+- [✓] Website เข้าถึงได้
+- [✓] ทดสอบ features ครบ
 
 ### Testing Checklist
 
-- [ ] เปิดหน้าเว็บได้
-- [ ] API Status เป็น "Connected"
-- [ ] เพิ่ม Todo ได้
-- [ ] ลบ Todo ได้
-- [ ] Statistics แสดงถูกต้อง
+- [✓] เปิดหน้าเว็บได้
+- [✓] API Status เป็น "Connected"
+- [✓] เพิ่ม Todo ได้
+- [✓] ลบ Todo ได้
+- [✓] Statistics แสดงถูกต้อง
 
+# บันทึกผล
+api ใช้งานได้ปกติ status ขึ้นถูกต้อง
+<img width="1433" height="724" alt="ภาพถ่ายหน้าจอ 2568-10-30 เวลา 00 24 55" src="https://github.com/user-attachments/assets/58b43d5a-9937-44ff-a8f8-2f048396fe62" />
+<img width="1440" height="757" alt="ภาพถ่ายหน้าจอ 2568-10-30 เวลา 00 25 43" src="https://github.com/user-attachments/assets/aa326212-9427-431c-b18b-26b7253fdf2b" />
+<img width="1425" height="720" alt="ภาพถ่ายหน้าจอ 2568-10-30 เวลา 00 30 30" src="https://github.com/user-attachments/assets/2544450b-5018-41af-88b7-d75c40aa6552" />
+### มีการเเก้ไข repo flask-todo-cicd ```https://github.com/Ice-Ittikorn/flask-todo-cicd.git``` ให้สามารถ deploy reailway ได้ 
+<img width="1437" height="662" alt="ภาพถ่ายหน้าจอ 2568-10-30 เวลา 00 33 05" src="https://github.com/user-attachments/assets/60bd2f86-1f39-48fe-bf5e-06686d2d9d46" />
+ขออณุญาตไม่เเก้ไข repo: Todo-list-CICD-2025 ```https://github.com/surachai-p/Todo-list-CICD-2025/pull/36``` เนื่องจาก pull reques ไปเเล้วเเละไม่ทราบว่าอาจาร์ยตรวจหรือยังจึงข้อส่งใน repo นี้เเทน
 
 ---
 
 ## ส่วนที่ 15: คำถามท้ายการทดลอง
 
 1. **CI/CD Pipeline**: อธิบายขั้นตอนใน GitHub Actions workflow
+- ขั้นตอนใน GitHub Actions Workflow
+  ```
+    1.Trigger – เริ่มทำงานเมื่อมีการ push หรือ pull_request ไปยัง branch ที่กำหนด
+    2.Checkout Code – ใช้ actions/checkout เพื่อดึงโค้ดจาก GitHub มายัง runner
+    3.Setup Environment – ติดตั้ง Node.js หรือเครื่องมือที่ต้องใช้ (actions/setup-node)
+    4.Install Dependencies – ติดตั้งแพ็กเกจทั้งหมดด้วย npm ci
+    5.Run Lint/Test – ตรวจสอบคุณภาพโค้ดด้วย npm run lint และรันทดสอบ
+    6.Build Project – รัน npm run build เพื่อสร้างไฟล์ static (ในโฟลเดอร์ out/)
+    7.Upload Artifact – อัปโหลดผลลัพธ์ build เพื่อเตรียม deploy
+    8.Deploy to GitHub Pages – ใช้ actions/deploy-pages เพื่อนำเว็บไซต์ขึ้น GitHub Pages โดยอัตโนมัติ
+  ```
 2. **CORS**: ทำไม Backend ต้อง enable CORS สำหรับ Frontend
-
+  - ป้องกันการถูกบล็อกโดย Browser – ถ้า Frontend (localhost:3000) เรียก API จาก Backend (localhost:5000) โดยไม่เปิด CORS จะถูกเบราว์เซอร์บล็อกทันที
+  - อนุญาตการสื่อสารระหว่างโดเมน – Backend ต้องบอกเบราว์เซอร์ว่า "อนุญาตให้เว็บนี้เข้าถึง API ได้" ผ่าน header เช่นAccess-Control-Allow-Origin: https://username.github.io
+  - รองรับ Frontend ที่ deploy แยกจาก Backend – เช่น Frontend อยู่บน GitHub Pages แต่ Backend อยู่บน Render
 
 ## ส่วนที่ 16: แหล่งข้อมูลเพิ่มเติม
 
@@ -1430,8 +1448,8 @@ todo-frontend/
 
 ## สรุป
 **URL ของนักศึกษาคือ**:
-- Frontend: `https://your-username.github.io/todo-frontend/`
-- Backend: `https://your-backend.onrender.com`
+- Frontend: `https://ice-ittikorn.github.io/todo-frontend/`
+- Backend: `https://flask-todo-cicd-a1sq.onrender.com`
 
 ---
 
