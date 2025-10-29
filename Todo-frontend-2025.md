@@ -1058,9 +1058,9 @@ npm run dev
 - ✅ UI สวยงาม มี animations
 
 ## บันทึกรูปผลการทดลอง
-```bash
+bash
 # บันทึกรูปผลการทดลองที่นี่
-``` 
+![alt text](image.png)
 
 ### ขั้นตอนที่ 8.4: Test Build
 
@@ -1172,9 +1172,9 @@ git push origin main
 
 
 ## บันทึกรูปผลการ Deploy
-```bash
+bash
 # บันทึกรูปผลการ Deploy ที่นี่
-```
+![alt text](image-1.png)
 
 ### ขั้นตอนที่ 10.3: หา URL ของ Website
 
@@ -1400,8 +1400,12 @@ todo-frontend/
 ## ส่วนที่ 15: คำถามท้ายการทดลอง
 
 1. **CI/CD Pipeline**: อธิบายขั้นตอนใน GitHub Actions workflow
+ตอบ คือกระบวนการอัตโนมัติที่ทำให้โค้ดถูก ทดสอบ → Build → Deploy โดยไม่ต้องทำเอง
+ขั้นตอนหลัก:Trigger – เริ่มทำงานเมื่อมี push หรือ PR
+          Jobs / Steps – Checkout โค้ด → ติดตั้ง → เทส → Build → Deploy
+          Artifacts / Cache – เก็บผลลัพธ์หรือข้อมูลชั่วคราวให้รันเร็วขึ้น
 2. **CORS**: ทำไม Backend ต้อง enable CORS สำหรับ Frontend
-
+ตอบ ใช้เพื่ออนุญาตให้ Frontend (เช่น :3000) เรียก Backend (เช่น :5000) ได้ถ้าไม่เปิด CORS → Browser จะบล็อก request ดังนั้น Backend ต้องตั้งค่า Access-Control-Allow-Origin เพื่อให้ Frontend เข้าถึง API ได้
 
 ## ส่วนที่ 16: แหล่งข้อมูลเพิ่มเติม
 
@@ -1431,7 +1435,7 @@ todo-frontend/
 ## สรุป
 **URL ของนักศึกษาคือ**:
 - Frontend: `https://your-username.github.io/todo-frontend/`
-- Backend: `https://your-backend.onrender.com`
+- Backend: `https://flask-todo-cicd-p21a.onrender.com`
 
 ---
 
