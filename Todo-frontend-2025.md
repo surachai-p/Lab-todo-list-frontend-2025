@@ -1022,6 +1022,10 @@ git push origin main
 
 รอให้ Backend redeploy บน Render (ประมาณ 3-5 นาที)
 
+<img width="1919" height="994" alt="image" src="https://github.com/user-attachments/assets/2b383806-7e27-447d-85b4-b8236e775bf7" />
+
+Error ผมไม่สามารถ deploy rander ได้ผมไม่ทราบสาเหตุ 
+
 ---
 
 ## ส่วนที่ 8: ทดสอบ Local
@@ -1058,9 +1062,7 @@ npm run dev
 - ✅ UI สวยงาม มี animations
 
 ## บันทึกรูปผลการทดลอง
-```bash
-# บันทึกรูปผลการทดลองที่นี่
-``` 
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/86537c3d-80cb-4af5-9fdd-a2bc30e46388" />
 
 ### ขั้นตอนที่ 8.4: Test Build
 
@@ -1172,9 +1174,10 @@ git push origin main
 
 
 ## บันทึกรูปผลการ Deploy
-```bash
-# บันทึกรูปผลการ Deploy ที่นี่
-```
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/c6e61a03-7e6c-4cd1-95fc-8cc09cb4eb94" />
+<img width="1532" height="768" alt="image" src="https://github.com/user-attachments/assets/a45fe2d4-d59f-4f91-91bc-293d16b04be9" />
+
+
 
 ### ขั้นตอนที่ 10.3: หา URL ของ Website
 
@@ -1358,41 +1361,41 @@ todo-frontend/
 
 ### Pre-deployment Checklist
 
-- [ ] Node.js 18+ ติดตั้งแล้ว
-- [ ] Git ติดตั้งแล้ว
-- [ ] GitHub Account พร้อม
-- [ ] Backend API ทำงานปกติ
-- [ ] CORS ตั้งค่าถูกต้อง
+- [✓] Node.js 18+ ติดตั้งแล้ว
+- [✓] Git ติดตั้งแล้ว
+- [✓] GitHub Account พร้อม
+- [❌] Backend API ทำงานปกติ
+- [❌] CORS ตั้งค่าถูกต้อง
 
 ### Development Checklist
 
-- [ ] สร้างโปรเจกต์ Next.js
-- [ ] ติดตั้ง dependencies ครบ
-- [ ] สร้าง API layer (`src/lib/api.js`)
-- [ ] สร้าง components ทั้ง 3 ตัว
-- [ ] สร้าง main page
-- [ ] แก้ไข styling
-- [ ] ทดสอบ local ผ่าน
+- [✓] สร้างโปรเจกต์ Next.js
+- [✓] ติดตั้ง dependencies ครบ
+- [✓] สร้าง API layer (`src/lib/api.js`)
+- [✓] สร้าง components ทั้ง 3 ตัว
+- [✓] สร้าง main page
+- [❌] แก้ไข styling
+- [❌] ทดสอบ local ผ่าน
 
 ### Deployment Checklist
 
-- [ ] สร้าง GitHub repository
-- [ ] สร้าง workflow file
-- [ ] ตั้งค่า GitHub Pages
-- [ ] ตั้งค่า workflow permissions
-- [ ] อัพเดท API URL ใน workflow
-- [ ] Push code ไป GitHub
-- [ ] Workflow รันสำเร็จ
-- [ ] Website เข้าถึงได้
-- [ ] ทดสอบ features ครบ
+- [✓] สร้าง GitHub repository
+- [✓] สร้าง workflow file
+- [✓] ตั้งค่า GitHub Pages
+- [❌] ตั้งค่า workflow permissions
+- [❌] อัพเดท API URL ใน workflow
+- [❌] Push code ไป GitHub
+- [❌] Workflow รันสำเร็จ
+- [❌] Website เข้าถึงได้
+- [❌] ทดสอบ features ครบ
 
 ### Testing Checklist
 
-- [ ] เปิดหน้าเว็บได้
-- [ ] API Status เป็น "Connected"
-- [ ] เพิ่ม Todo ได้
-- [ ] ลบ Todo ได้
-- [ ] Statistics แสดงถูกต้อง
+- [❌] เปิดหน้าเว็บได้
+- [❌] API Status เป็น "Connected"
+- [❌] เพิ่ม Todo ได้
+- [❌] ลบ Todo ได้
+- [❌] Statistics แสดงถูกต้อง
 
 
 ---
@@ -1400,9 +1403,38 @@ todo-frontend/
 ## ส่วนที่ 15: คำถามท้ายการทดลอง
 
 1. **CI/CD Pipeline**: อธิบายขั้นตอนใน GitHub Actions workflow
+- CI/CD (Continuous Integration / Continuous Deployment) เป็นกระบวนการอัตโนมัติที่ช่วยให้เราทดสอบและ deploy โค้ดได้ง่ายและปลอดภัย
+  1.1 Trigger / Event
+    - Workflow จะเริ่มทำงานเมื่อเกิดเหตุการณ์บางอย่าง เช่น push หรือ pull_request
+    - ตัวอย่าง: เมื่อ push เข้า branch main ให้ workflow ทำงาน
+  1.2 Checkout Code
+    - ใช้ action actions/checkout@v3 เพื่อดึงโค้ดจาก repository มาที่ runner
+    - ทำให้ขั้นตอนถัดไปสามารถเข้าถึงไฟล์โค้ดได้
+  1.3 Setup Environment / Dependencies
+    - ติดตั้ง dependencies ที่จำเป็น เช่น Node.js, Python หรือ Docker
+    - ตัวอย่าง: actions/setup-node@v3 เพื่อติดตั้ง Node.js และ npm
+  1.4 Install Packages
+    - ติดตั้ง dependencies ของโปรเจกต์ เช่น npm install หรือ pip install -r requirements.txt
+  1.5 Run Tests (CI)
+    - รัน unit test หรือ integration test เพื่อเช็คว่าโค้ดยังทำงานถูกต้อง
+    - ตัวอย่าง: npm test
+  1.6 Build (Optional)
+    - Build แอปพลิเคชัน เช่น npm run build สำหรับ Next.js หรือ React
+  1.7 Deploy (CD)
+    - ส่งโค้ดขึ้น server หรือ hosting เช่น Vercel, Netlify, AWS
+    - ตัวอย่าง: rsync ไปยัง server หรือใช้ vercel-action
 2. **CORS**: ทำไม Backend ต้อง enable CORS สำหรับ Frontend
-
-
+  - คือมาตรการความปลอดภัยของเบราว์เซอร์ ที่จำกัดการเรียก API ข้าม domain
+  - ปัญหา
+      ถ้า Frontend อยู่บน http://localhost:3000 และ Backend อยู่บน http://localhost:5000
+      เบราว์เซอร์จะบล็อก request เพราะเป็น cross-origin
+  - การแก้ไข:
+      Backend ต้องส่ง header Access-Control-Allow-Origin ให้เบราว์เซอร์อนุญาต
+  - สรุปเหตุผล:
+     - เพื่อให้ Frontend สามารถดึงข้อมูลจาก Backend ได้
+     - ป้องกัน error แบบ CORS policy blocked
+     - ทำให้สามารถพัฒนาและ deploy แอปแบบแยก frontend/backend ได้
+    
 ## ส่วนที่ 16: แหล่งข้อมูลเพิ่มเติม
 
 ### Documentation
@@ -1431,7 +1463,7 @@ todo-frontend/
 ## สรุป
 **URL ของนักศึกษาคือ**:
 - Frontend: `https://your-username.github.io/todo-frontend/`
-- Backend: `https://your-backend.onrender.com`
+- Backend: https://flask-todo-cicd-n7yl.onrender.com
 
 ---
 
