@@ -1058,9 +1058,10 @@ npm run dev
 - ✅ UI สวยงาม มี animations
 
 ## บันทึกรูปผลการทดลอง
-```bash
-# บันทึกรูปผลการทดลองที่นี่
-``` 
+
+
+<img width="1919" height="1011" alt="image" src="https://github.com/user-attachments/assets/19562c01-c417-451a-af80-a2a199e35500" />
+
 
 ### ขั้นตอนที่ 8.4: Test Build
 
@@ -1172,9 +1173,10 @@ git push origin main
 
 
 ## บันทึกรูปผลการ Deploy
-```bash
-# บันทึกรูปผลการ Deploy ที่นี่
-```
+
+
+<img width="1919" height="764" alt="image" src="https://github.com/user-attachments/assets/cf33c811-2e96-4124-b9ae-948bca237633" />
+
 
 ### ขั้นตอนที่ 10.3: หา URL ของ Website
 
@@ -1203,9 +1205,10 @@ https://your-username.github.io/todo-frontend/
 
 ---
 ## บันทึกรูปผลการรันหน้า Front-end
-```bash
-# บันทึกรูปผลการรันหน้า Front-end ที่นี่
-```
+
+
+<img width="1919" height="969" alt="image" src="https://github.com/user-attachments/assets/5e318652-8e2e-4fae-bce0-1c0cc560ff19" />
+
 
 ## ส่วนที่ 11: Troubleshooting
 
@@ -1358,41 +1361,41 @@ todo-frontend/
 
 ### Pre-deployment Checklist
 
-- [ ] Node.js 18+ ติดตั้งแล้ว
-- [ ] Git ติดตั้งแล้ว
-- [ ] GitHub Account พร้อม
-- [ ] Backend API ทำงานปกติ
-- [ ] CORS ตั้งค่าถูกต้อง
+- ✅ Node.js 18+ ติดตั้งแล้ว
+- ✅ Git ติดตั้งแล้ว
+- ✅ GitHub Account พร้อม
+- ✅ Backend API ทำงานปกติ
+- ✅ CORS ตั้งค่าถูกต้อง
 
 ### Development Checklist
 
-- [ ] สร้างโปรเจกต์ Next.js
-- [ ] ติดตั้ง dependencies ครบ
-- [ ] สร้าง API layer (`src/lib/api.js`)
-- [ ] สร้าง components ทั้ง 3 ตัว
-- [ ] สร้าง main page
-- [ ] แก้ไข styling
-- [ ] ทดสอบ local ผ่าน
+- ✅ สร้างโปรเจกต์ Next.js
+- ✅ ติดตั้ง dependencies ครบ
+- ✅ สร้าง API layer (`src/lib/api.js`)
+- ✅ สร้าง components ทั้ง 3 ตัว
+- ✅ สร้าง main page
+- ✅ แก้ไข styling
+- ✅ ทดสอบ local ผ่าน
 
 ### Deployment Checklist
 
-- [ ] สร้าง GitHub repository
-- [ ] สร้าง workflow file
-- [ ] ตั้งค่า GitHub Pages
-- [ ] ตั้งค่า workflow permissions
-- [ ] อัพเดท API URL ใน workflow
-- [ ] Push code ไป GitHub
-- [ ] Workflow รันสำเร็จ
-- [ ] Website เข้าถึงได้
-- [ ] ทดสอบ features ครบ
+- ✅ สร้าง GitHub repository
+- ✅ สร้าง workflow file
+- ✅ ตั้งค่า GitHub Pages
+- ✅ ตั้งค่า workflow permissions
+- ✅ อัพเดท API URL ใน workflow
+- ✅ Push code ไป GitHub
+- ✅ Workflow รันสำเร็จ
+- ✅ Website เข้าถึงได้
+- ✅ ทดสอบ features ครบ
 
 ### Testing Checklist
 
-- [ ] เปิดหน้าเว็บได้
-- [ ] API Status เป็น "Connected"
-- [ ] เพิ่ม Todo ได้
-- [ ] ลบ Todo ได้
-- [ ] Statistics แสดงถูกต้อง
+- ✅ เปิดหน้าเว็บได้
+- ✅ API Status เป็น "Connected"
+- ✅ เพิ่ม Todo ได้
+- ✅ ลบ Todo ได้
+- ✅ Statistics แสดงถูกต้อง
 
 
 ---
