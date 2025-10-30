@@ -1058,9 +1058,7 @@ npm run dev
 - ✅ UI สวยงาม มี animations
 
 ## บันทึกรูปผลการทดลอง
-```bash
-# บันทึกรูปผลการทดลองที่นี่
-``` 
+![alt text](screencapture-192-168-1-84-3000-2025-10-31-04_15_59.png)
 
 ### ขั้นตอนที่ 8.4: Test Build
 
@@ -1172,9 +1170,7 @@ git push origin main
 
 
 ## บันทึกรูปผลการ Deploy
-```bash
-# บันทึกรูปผลการ Deploy ที่นี่
-```
+![alt text](<Screenshot 2568-10-31 at 05.03.41.png>)
 
 ### ขั้นตอนที่ 10.3: หา URL ของ Website
 
@@ -1203,9 +1199,7 @@ https://your-username.github.io/todo-frontend/
 
 ---
 ## บันทึกรูปผลการรันหน้า Front-end
-```bash
-# บันทึกรูปผลการรันหน้า Front-end ที่นี่
-```
+![alt text](<Screenshot 2568-10-31 at 05.10.21.png>)
 
 ## ส่วนที่ 11: Troubleshooting
 
@@ -1430,8 +1424,6 @@ todo-frontend/
 
 ## สรุป
 **URL ของนักศึกษาคือ**:
-- Frontend: `https://your-username.github.io/todo-frontend/`
-- Backend: `https://your-backend.onrender.com`
-
+- Frontend: `https://kritternai.github.io/Lab-todo-list-frontend-2025/`
 ---
 
